@@ -1,6 +1,6 @@
 # Resolve conflicting hire limits
 
-**Instrument hire** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3604) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#resolve-conflicting-hire-limits)
+**Instrument hire** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3604)
 
 **How long can I keep this violin?** A rental assistant has two different answers for the same question. Passing both to a model without checking can turn a conflict into a confident guess.
 
